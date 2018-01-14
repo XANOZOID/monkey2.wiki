@@ -1,1 +1,1 @@
-Welcome to the monkey2 wiki!
+This wiki will contain a couple of notes, tutorials, and snippets or anything else I find helpful. 
