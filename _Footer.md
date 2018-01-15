@@ -1,1 +1,1 @@
-footer for homepage
+This wiki is a work in progress and will eventually be added directly into the [DOCS](http://turdus.be/monkey2docs/docs/). 
