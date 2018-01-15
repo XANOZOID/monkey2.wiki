@@ -1,4 +1,5 @@
 ### [Home](https://github.com/forgotten-king/monkey2/wiki)
 - Mojox
    - [Themes: An Overview](https://github.com/forgotten-king/monkey2/wiki/Theme-Guide)
-   - Snippets / Examples _"Planned"_
+   - _todo:_ Snippets / Examples
+   - _todo:_ Making Components(Manual)
