@@ -113,7 +113,7 @@ Themes are resources and must be stored in a directory which has been imported i
 ### Instructions
 1. Create a theme json file
 2. Make sure it is in an assets directory
-3. Make sure it is located in the assets directory, in a "themes" directory
+3. **Make sure it is located in the assets directory, in a "themes" directory**
 4. Import the assets directory into your app
 5. Before an application instance is created, set the `MOJO_INITIAL_THEME` config.
 
