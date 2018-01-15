@@ -51,9 +51,11 @@ A brief summary of what each property is supposed to do.
 - `extends`: Defines what style to inherit from. A `string`.
 - `font`: Defines what the text inside this style will be using. A `string` referencing a _font key_.
 - `iconColor`: Background color for an object. A `string` of _hex_ or a _color key_ index.
-- `icons`:
-- `margin`:
-- `padding`:
-- `skin`:
-- `skinColor`:
-- `textColor`:
+- `icons`: This is a texture([example](https://github.com/blitz-research/monkey2/blob/develop/modules/mojox/assets/themes/checkbox_icons.png)) full of other icons.  A `string` _link_ to a _image file_.  
+- `margin`: ...
+- `padding`: ...
+- `skin`: Typically for texturing input, like a button. A `string` _link_ to a _image file_. 
+- `skinColor`: Defines the background color for a skin. A `string` of _hex_ or a _color key_ index.
+- `textColor`: Defines the color of the font being displayed. A `string` of _hex_ or a _color key_ index.
+
+#### 
