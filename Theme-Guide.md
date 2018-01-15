@@ -38,7 +38,7 @@ _Example_:
 Now you can use the fonts `normal`, `fixedWidth`, or `small` as values for fonts in your styles section.
 
  
-### Styles General
+### Styles
 Styles are the primary focus for a theme. Here you will be defining what each style will be displayed as. It is a collection of keys which are later used in your app by their respective classes. All styles derive from the default style by default. . . 
 
 Styles are in charge of the following:
