@@ -1,4 +1,4 @@
-# Overview
+# Overview      . . . . . . _[comments](https://github.com/forgotten-king/monkey2/issues/1)_
 1. **Theme file structure**
     1. _color section_
     2. _fonts section_
