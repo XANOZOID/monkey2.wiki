@@ -1,1 +1,1 @@
-This wiki is a work in progress and will eventually be added directly into the [DOCS](http://turdus.be/monkey2docs/docs/). 
+This wiki is a WIP. Eventually, merging with the [DOCS](http://turdus.be/monkey2docs/docs/). 
