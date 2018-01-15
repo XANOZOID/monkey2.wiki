@@ -1,3 +1,3 @@
 - Mojox
    - [Themes: An Overview](https://github.com/forgotten-king/monkey2/wiki/Theme-Guide)
-   - Snippets / Examples _Planned_
+   - Snippets / Examples _"Planned"_
