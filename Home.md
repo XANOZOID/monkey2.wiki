@@ -8,3 +8,6 @@ Anyone and everyone is welcome, and wanted, to contribute when possible.
 
 ## Requests
 Have a request for a concept overview, a manual, snippets, or a tutorial? Please leave a message and I/Others will get back to you.
+
+
+# This wiki is a work in progress and most of the content will be merged with the docs later on.
