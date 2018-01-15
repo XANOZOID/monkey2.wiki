@@ -1,7 +1,12 @@
 # Welcome!
 Monkey2 is a new programming language designed by Mark Sibly, creator of the ‘Blitz’ range of languages ([Read More](http://monkeycoder.co.nz/about-monkey-2/)).
 
-**This wiki will attempt to serve** as an overview of various topics such as concepts, manuals, code snippets, and tutorials. 
+**This wiki will attempt to serve** as an overview of various topics. Topics include:
+- Concept overviews
+- Usage Guides 
+- Module categorized help
+- Useful Code Snippets / Collections
+- Tutorials
 
 ## Contributing
 Anyone and everyone is welcome, and wanted, to contribute when possible. 
